@@ -2,7 +2,9 @@
 
 Gradient Atlas is an interactive textbook on how large language models are built, from data preparation and pre-training through reinforcement learning and inference.
 
-## Run the course
+**[Open Gradient Atlas online](https://paolomandica.github.io/gradient-atlas/)**
+
+## Run the course locally
 
 Open [index.html](index.html) directly in a modern browser. All course assets are local. Only the optional source links need internet access.
 
